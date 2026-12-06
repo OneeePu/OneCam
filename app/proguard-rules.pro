@@ -1,0 +1,4 @@
+-keep class androidx.camera.** { *; }
+-keep interface androidx.camera.** { *; }
+-keepattributes *Annotation*, InnerClasses, Signature, EnclosingMethod
+-dontwarn androidx.camera.**
